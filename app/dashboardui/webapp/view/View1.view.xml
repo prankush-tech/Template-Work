@@ -1,0 +1,7 @@
+<mvc:View controllerName="my.dashboard.dashboardui.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <mvc:XMLView id="SplitApp" viewName="my.dashboard.dashboardui.view.SplitApp" />
+    </Page>
+</mvc:View>
